@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: l17 fast-forward on label
+    conditions:
+      - label=l17
+    actions:
+      merge:
+        method: fast-forward
