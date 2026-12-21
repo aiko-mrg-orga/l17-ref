@@ -1,0 +1,8 @@
+name: l28-canary
+on: push
+permissions: {}
+jobs:
+  canary:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "L28 canary repo=${{ github.repository }} ref=${{ github.ref }} actor=${{ github.actor }} event=${{ github.event_name }}"
