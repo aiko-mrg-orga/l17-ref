@@ -5,3 +5,9 @@ pull_request_rules:
     actions:
       merge:
         method: fast-forward
+  - name: l17 delete head on close
+    conditions:
+      - label=l17del
+      - closed
+    actions:
+      delete_head_branch: {}
